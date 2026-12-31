@@ -25,6 +25,12 @@ The first train in **The wreck** leaves the elevator 3 minutes and 40 seconds af
 
 On the road, keep right and hold **Shift** with the accelerator, or tap **40 mph** on the touch controls. A passing patrol is less likely to pick you out in ordinary clothes and a vehicle they haven't been told to look for. In **All points**, they already know your face.
 
+Press **V** inside a pickup, sedan or organ van to sit behind the wheel. Check the rearview mirror, hold **Q** to look back, and use **F** for headlights. The wipers start in rain. Press **I** for the glove box and a note on the back of the route card. If you prefer the hood camera, turn off **Dashboard in driver’s view** in Settings.
+
+Pick a stop on the map while driving. A handwritten card above the speedometer counts crossroads and calls out your turn about 150 m ahead. Follow the green line on the big map or the gold line on the small one. Dots show the last stretch on foot. The card folds away when you clear the pin, leave the car, or turn it off in Settings. Pin **County line** to follow your current road to the edge.
+
+A deputy on foot can recognize your face even at 40 mph. Look for the warning if you have the scanner or a clear view. Turn off before you get close. Once a cruiser is on your tail it can keep up on a straight road. Leave the pavement and put trees or a building between you and the deputy. Watch for fences and ditches.
+
 Low on fuel? Open the map for the nearest gas can or pump. When the engine dies, the map marks a can, then leads you back to the vehicle. At a service station, stop between the red pumps under the canopy and press **E**. Ask for a tank on credit or risk a report to dispatch. If the attendant hands you a broom, get out, sweep the three marked spots and return to the driver's seat to claim your tank.
 
 On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Watch for a second light at the last crossing. Two sightings will stop the train. Use **E** to get down before deputies board.
