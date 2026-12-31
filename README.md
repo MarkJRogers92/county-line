@@ -17,6 +17,10 @@ Pick **The wreck** for the dusk opening or **Short county** for a closer boundar
 - **V** switches the view, **Q** looks back and **F** switches lights.
 - **Esc** pauses. You can save and return to the title from there.
 
+On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Two sightings will stop the train. Use **E** to get down before deputies board.
+
+In the skiff, follow the channel buoys. When you see a bridge watch, build up speed, turn off the light, and release the throttle to coast. If a patrol boat pulls out, try to put a bend between you.
+
 Saves and the last 30 results stay in the current browser. Starting over replaces the active run. For a lower graphics load, select **Performance** in Settings before starting. The game features lightning and flashing beacons, which you can turn off in Settings.
 
 ## About

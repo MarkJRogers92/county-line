@@ -26,6 +26,46 @@ https://polyhaven.com/a/asphalt_02
 https://polyhaven.com/license
 https://creativecommons.org/publicdomain/zero/1.0/
 
+CHARACTER ART
+
+Afterglow fits and animates the portraits. It uses modified, reduced
+resolution meshes, eye and hair maps and skin colour samples derived from
+the MakeHuman core assets. These assets are provided under CC0 1.0.
+https://static.makehumancommunity.org/about/license.html
+
+Portrait surface detail adapts Infinite, 3D Head Scan by Lee Perry-Smith,
+Infinite-Realities, based on a work at www.triplegangers.com. The geometry
+was registered, filtered and resampled for local facial detail. The original
+scan and its textures are omitted.
+https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/LeePerrySmith/LeePerrySmith_License.txt
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+HSRD-100 by Digital Reality Lab, 2025, modified.
+https://huggingface.co/datasets/digitalrealitylab/HSRD-100
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Nine registered surfaces were aligned to common facial landmarks. Depth,
+landmark variations and median colour differences were reduced to compact
+shape and colour data. The original meshes and photographs are omitted.
+The selected records were HSR0015-Body-023, HSR0023-Body-017,
+HSR0027-Body-025, HSR0028-Body-058, HSR0040-Body-004, HSR0042-Body-018,
+HSR0081-Body-014, HSR0102-Body-034 and HSR0112-Body-018.
+
+Google GNM Head v4 by Google LLC. The adapted shape pack uses 32 projected,
+resampled and quantized facial displacement fields. The animation, textures
+and fitted faces are Afterglow's. See Google-GNM.txt for the Apache 2.0 license.
+https://huggingface.co/google/gnm-v4
+https://github.com/google/GNM
+
+The data used in this project was obtained from mocap.cs.cmu.edu. The
+database was created with funding from NSF EIA-0196217. Movement uses
+relative foot positions, velocities, turns and upper body angles derived
+from selected Carnegie Mellon Graphics Lab takes via Bruce Hahne's BVH
+conversion.
+https://mocap.cs.cmu.edu/
+https://github.com/una-dinosauria/cmu-mocap
+
 SOFTWARE NOTICES
 
 Afterglow includes material adapted from these MIT-licensed projects.
