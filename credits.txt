@@ -16,6 +16,11 @@ People, agencies, businesses, broadcasts and events are fictional.
 
 FONTS AND MATERIALS
 
+Caveat by the Caveat Project Authors, copyright 2014.
+Kalam by Indian Type Foundry, copyright 2014.
+Google Fonts Latin web fonts under SIL Open Font License 1.1.
+See fonts/OFL-Caveat.txt and fonts/OFL-Kalam.txt.
+
 Barlow Condensed by Jeremy Tribby and the Barlow Project authors.
 Copyright 2017 The Barlow Project Authors, https://github.com/jpt/barlow
 Licensed under the SIL Open Font License 1.1, included in fonts/OFL.txt.

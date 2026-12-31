@@ -31,7 +31,11 @@ On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns t
 
 In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south, up to three times as fast in **Flash flood**. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, hold the indicated bank, then cut to the other side when prompted. Three close cuts can run the launch aground. In **All points**, watch for a second crew sweeping the river beyond the bridges. Hug the bank opposite its searchlight and let the current carry you by. You can also beach the skiff and leave on foot.
 
-Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone. Three separate accounts make the front page. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 18 possible follow-up clippings.
+Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone. Three separate accounts make the front page. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 24 possible follow-up clippings.
+
+**Ronnie’s card** is an optional errand. Look by the cash register inside the Silver Star Diner in the first town. The driver’s bowling friends are passing a card around. Each county gives you a list of three names. Pin a name from the card, the map, your pack or the notebook. When you meet someone on your list, ask for a signature in place of a favor. Each signature is worth 250 points. Carry all three over the line for another 500 and choose your own message. The run log saves the signatures you’ve collected across counties.
+
+Check **R** after a local KCLN bulletin. If you heard about someone who’s available, you can mark their address from the radio log. A pocket radio or the radio in a pickup, sedan or organ van picks up 870 AM. Listen as the signal fades near the county line.
 
 Look for Paulette Greer outside the hardware store across from First Chapel. Once you’ve met her, check the notebook for a chance to talk again. What you decide changes both the manhunt and what the Register prints.
 
@@ -41,6 +45,6 @@ Saves and the last 30 results stay in the current browser. Opening a scenario li
 
 ## About
 
-A single-player game by Mark Rogers. The characters, agencies and events are fictional. [Credits and software notices](https://markjrogers92.github.io/county-line/credits.txt) · [Font license](https://markjrogers92.github.io/county-line/fonts/OFL.txt)
+A single-player game by Mark Rogers. The characters, agencies and events are fictional. [Credits and software notices](https://markjrogers92.github.io/county-line/credits.txt) · [Barlow](https://markjrogers92.github.io/county-line/fonts/OFL.txt) · [Kalam](https://markjrogers92.github.io/county-line/fonts/OFL-Kalam.txt) · [Caveat](https://markjrogers92.github.io/county-line/fonts/OFL-Caveat.txt)
 
 This repository hosts the playable browser build.
