@@ -23,9 +23,13 @@ Talk to the vet by the first red barn. Giving her a hand changes the farm. Askin
 
 The first train in **The wreck** leaves the elevator 3 minutes and 40 seconds after you start moving. The pickup in the yard is running on reserve. There's a gas can on the table inside the red barn. Use **Fill the tank** beside the pickup or while stopped in the driver’s seat. Drive north, stop at the grain elevator, get out and approach a boxcar. You have a last chance to climb on as the train starts to move.
 
+On the road, keep right and hold **Shift** with the accelerator, or tap **40 mph** on the touch controls. A passing patrol is less likely to pick you out in ordinary clothes and a vehicle they haven't been told to look for. In **All points**, they already know your face.
+
+Low on fuel? Open the map for the nearest gas can or pump. When the engine dies, the map marks a can, then leads you back to the vehicle. At a service station, stop between the red pumps under the canopy and press **E**. Ask for a tank on credit or risk a report to dispatch. If the attendant hands you a broom, get out, sweep the three marked spots and return to the driver's seat to claim your tank.
+
 On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Watch for a second light at the last crossing. Two sightings will stop the train. Use **E** to get down before deputies board.
 
-In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south, up to three times as fast in **Flash flood**. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, hold the indicated bank, then cut to the other side when prompted. Three close cuts can run the launch aground. You can also beach the skiff and leave on foot.
+In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south, up to three times as fast in **Flash flood**. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, hold the indicated bank, then cut to the other side when prompted. Three close cuts can run the launch aground. In **All points**, watch for a second crew sweeping the river beyond the bridges. Hug the bank opposite its searchlight and let the current carry you by. You can also beach the skiff and leave on foot.
 
 Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone. Three separate accounts make the front page. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 18 possible follow-up clippings.
 
