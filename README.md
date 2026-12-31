@@ -27,11 +27,13 @@ On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns t
 
 In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south, up to three times as fast in **Flash flood**. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, hold the indicated bank, then cut to the other side when prompted. Three close cuts can run the launch aground. You can also beach the skiff and leave on foot.
 
-Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone to file up to three accounts. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 14 possible follow-up clippings.
+Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone. Three separate accounts make the front page. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 18 possible follow-up clippings.
 
 Look for Paulette Greer outside the hardware store across from First Chapel. Once you’ve met her, check the notebook for a chance to talk again. What you decide changes both the manhunt and what the Register prints.
 
-Saves and the last 30 results stay in the current browser. Starting over replaces the active run. For a lower graphics load, select **Performance** in Settings before starting. The game features lightning and flashing beacons, which you can turn off in Settings.
+On an open road near the edge of the county, look for a patrol car with its lights on and a warning triangle behind it. You can drive past, get out to talk or come back later. If you miss the turn, **J** lets you mark the spot.
+
+Saves and the last 30 results stay in the current browser. Opening a scenario link with an unfinished run takes you to the title screen. You can continue or confirm a new run. Keep the game open in one tab to avoid conflicting saves. For a lower graphics load, select **Performance** in Settings before starting. The game features lightning and flashing beacons, which you can turn off in Settings.
 
 ## About
 
