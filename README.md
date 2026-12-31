@@ -21,13 +21,15 @@ Pick up the scanner with **E**, then inspect the papers, back doors and front wh
 
 Talk to the vet by the first red barn. Giving her a hand changes the farm. Asking for a ride sends a driver to the old weigh station. Listen for them on CB 14 with the scanner or from a pickup. The map shows how long they’ll wait.
 
-The first train in **The wreck** leaves the elevator 3 minutes and 40 seconds after you start moving. The pickup in the yard is running on reserve. There's a gas can on the table inside the red barn. When you're in the truck, open your pack and use the can. Drive north, stop at the grain elevator, get out and approach a boxcar. You have a last chance to climb on as the train starts to move.
+The first train in **The wreck** leaves the elevator 3 minutes and 40 seconds after you start moving. The pickup in the yard is running on reserve. There's a gas can on the table inside the red barn. Use **Fill the tank** beside the pickup or while stopped in the driver’s seat. Drive north, stop at the grain elevator, get out and approach a boxcar. You have a last chance to climb on as the train starts to move.
 
 On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Watch for a second light at the last crossing. Two sightings will stop the train. Use **E** to get down before deputies board.
 
-In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, try to put a bend between you.
+In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south, up to three times as fast in **Flash flood**. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, hold the indicated bank, then cut to the other side when prompted. Three close cuts can run the launch aground. You can also beach the skiff and leave on foot.
 
-Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone to file up to three accounts. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps any follow-up clippings you collect.
+Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone to file up to three accounts. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 14 possible follow-up clippings.
+
+Look for Paulette Greer outside the hardware store across from First Chapel. Once you’ve met her, check the notebook for a chance to talk again. What you decide changes both the manhunt and what the Register prints.
 
 Saves and the last 30 results stay in the current browser. Starting over replaces the active run. For a lower graphics load, select **Performance** in Settings before starting. The game features lightning and flashing beacons, which you can turn off in Settings.
 
