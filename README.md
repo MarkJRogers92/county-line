@@ -61,7 +61,9 @@ On a touchscreen use the left pad to move, drag the world to look and tap **Low*
 
 - In ordinary clothes, in a vehicle nobody has reported, a passing patrol may miss you. Keep right and hold **Shift**. In **All points**, they already know your face.
 - A deputy on foot can recognize you even at 40 mph. When you're warned about one, turn off before you get close.
+- At night, driving with your lights off (**F**) makes you harder to spot from a distance.
 - A cruiser on your tail can keep up on a straight road. Leave the pavement and put trees or a building between you. Watch for fences and ditches.
+- Eat and stay warm to catch your breath faster after a sprint. Cold slows you down.
 - Watch the deer along field edges and the herons at the water. Crouch to get close. If they bolt while you’re still, listen for a dog or a passing engine.
 - On foot near the tracks, a boxcar blocks a deputy's view. It doesn't block the helicopter's.
 
