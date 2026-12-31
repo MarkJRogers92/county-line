@@ -6,7 +6,8 @@ Game development and testing with Codex
 County stories, KCLN copy, additional development and testing with Claude
 
 Built with Afterglow and Three.js. The county uses the Supercell town,
-rail and farm kits. The search helicopter, driver's hands and hounds were made in Blender.
+rail and farm kits. The search helicopter, driver's hands, deer, herons and hounds
+were made in Blender.
 The patrol car, deputy and civilian bases were made with Meshy. The civilian
 rigs were adapted from The Last Summer. Key art made with OpenAI image
 generation. Cinder Road, radio performances and ambience made

@@ -2,56 +2,106 @@
 
 [Play County Line in your browser](https://markjrogers92.github.io/county-line/)
 
-The prison van has rolled on Route 17. Rain on the roof. A police scanner in the grass. One farmhouse with the lights on.
+The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in the grass. One farmhouse still has its lights on.
 
-You have to get out of the county. Take a chance on a stranger, catch the westbound freight, find a car or take the river. While you’re running, you can investigate who opened the door. What you tell the local newspaper changes the front page.
+You have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
-## First run
+## Pick a start
 
-Pick **The wreck** for the dusk opening or **Short county** for a closer boundary. Take a moment to look around. The search waits for your first move or action, except in **All points**.
+| Start | What changes |
+| --- | --- |
+| [The wreck](https://markjrogers92.github.io/county-line/?play=dusk) | A rainy evening and a little time to decide. |
+| [Short county](https://markjrogers92.github.io/county-line/?play=short) | The same back roads with a closer boundary. |
+| [All points](https://markjrogers92.github.io/county-line/?play=hot) | Daylight. Every patrol already has your description. |
+| [Blackout](https://markjrogers92.github.io/county-line/?play=night) | Fog, a flashlight and a train leaving at midnight, 3:18 into the run. |
+| [Flash flood](https://markjrogers92.github.io/county-line/?play=flood) | Start before dawn. The storm lasts ten minutes and the river runs fast. |
 
-Pick up the scanner with **E**, then inspect the papers, back doors and front wheels before you go. Get to the farmhouse for work clothes. Open the map with **M** to pin a destination or mark a spot yourself.
+Use **County seed** to revisit a map, or **Shuffle** for a different one. The original county is **1997**.
 
-- **WASD** moves or drives. Drag to look or use the arrow keys.
-- **Shift** sprints. **C** crouches, **X** crawls and **Space** jumps, vaults or brakes.
-- **E** interacts and **Tab** cycles between actions.
-- **I** opens the pack. **R** opens the radio and **J** opens your notebook.
-- **V** switches the view, **Q** looks back and **F** switches lights.
-- **Esc** pauses. You can save and return to the title from there.
+## Your first five minutes
 
-Talk to the vet by the first red barn. Giving her a hand changes the farm. Asking for a ride sends a driver to the old weigh station. Listen for them on CB 14 with the scanner or from a pickup. The map shows how long they’ll wait.
+1. Pick **The wreck**, or **Short county** for a closer boundary. Take your time looking around. The search waits for your first move or action, except in **All points**.
+2. Pick up the scanner with **E**. It shows where the police last looked and warns you about units nearby.
+3. Look over the papers, back doors and front wheels of the van for clues.
+4. Go to the lit farmhouse for work clothes.
+5. Open the map with **M** and pin a way out. You can also mark your own spot.
 
-The first train in **The wreck** leaves the elevator 3 minutes and 40 seconds after you start moving. The pickup in the yard is running on reserve. There's a gas can on the table inside the red barn. Use **Fill the tank** beside the pickup or while stopped in the driver’s seat. Drive north, stop at the grain elevator, get out and approach a boxcar. You have a last chance to climb on as the train starts to move.
+## Four ways out
 
-On the road, keep right and hold **Shift** with the accelerator, or tap **40 mph** on the touch controls. A passing patrol is less likely to pick you out in ordinary clothes and a vehicle they haven't been told to look for. In **All points**, they already know your face.
+### Catch a ride
 
-Press **V** inside a pickup, sedan or organ van to sit behind the wheel. Check the rearview mirror, hold **Q** to look back, and use **F** for headlights. The wipers start in rain. Press **I** for the glove box and a note on the back of the route card. If you prefer the hood camera, turn off **Dashboard in driver’s view** in Settings.
+Ask the vet by the first red barn for a ride. A driver heads for the old weigh station, and the map shows how long they'll wait. You can hear them on CB 14 with the scanner or in a pickup.
 
-Pick a stop on the map while driving. A handwritten card above the speedometer counts crossroads and calls out your turn about 150 m ahead. Follow the green line on the big map or the gold line on the small one. Dots show the last stretch on foot. The card folds away when you clear the pin, leave the car, or turn it off in Settings. Pin **County line** to follow your current road to the edge.
+### Ride the westbound freight
 
-A deputy on foot can recognize your face even at 40 mph. Look for the warning if you have the scanner or a clear view. Turn off before you get close. Once a cruiser is on your tail it can keep up on a straight road. Leave the pavement and put trees or a building between you and the deputy. Watch for fences and ditches.
+In **The wreck**, the first train leaves the grain elevator 3 minutes and 40 seconds after you start moving. Go north to the elevator and walk up to a boxcar. You have one last chance to climb on as it starts to roll. On board, hold **Shift** or tap **Fast** to pass time. It slows down before each search, so crouch and move to the far side when you're told. Watch for a second light at the last crossing. Two sightings stop the train. If that happens, get down with **E** before the deputies board.
 
-Low on fuel? Open the map for the nearest gas can or pump. When the engine dies, the map marks a can, then leads you back to the vehicle. At a service station, stop between the red pumps under the canopy and press **E**. Ask for a tank on credit or risk a report to dispatch. If the attendant hands you a broom, get out, sweep the three marked spots and return to the driver's seat to claim your tank.
+### Cross the line by road or on foot
 
-Watch the brake lights at stop signs. At a railroad crossing, a bell sounds before the arms come down. When a train is loading at the elevator, the main crossing stays closed. Use the road one section over to get around it. On foot, a boxcar can break a deputy’s line of sight. The helicopter can still see you. Listen to KCLN after a close call at the tracks.
+Head for any edge of the map. The pickup in the farmyard is nearly out of gas, but there's a gas can on the table inside the red barn. Choose **Fill the tank** beside the pickup or while stopped in the driver’s seat.
 
-Look for a farm stand on the map or watch for red-striped awnings along the north–south roads. Get out and read the notebook. Take a bite to restore energy or leave a packed lunch for the next person. Check the Register after your run. Some stretches have a series of four red signs with a rhyme. You’ll find the new farm stands and signs on a fresh run. Earlier saves keep their original roads.
+### Take the skiff
 
-On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Watch for a second light at the last crossing. Two sightings will stop the train. Use **E** to get down before deputies board.
+Mark **Juniper Landing** on the map. Look inside the boathouse for the key, walk out along the pier and board with **E**. South is downstream. A tire iron will also get you aboard, but prying the lock makes noise.
 
-In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south, up to three times as fast in **Flash flood**. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, hold the indicated bank, then cut to the other side when prompted. Three close cuts can run the launch aground. In **All points**, watch for a second crew sweeping the river beyond the bridges. Hug the bank opposite its searchlight and let the current carry you by. You can also beach the skiff and leave on foot.
+## Keys
 
-Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone. Three separate accounts make the front page. When you get clear, the last radio call plays over your departure. Use **Skip**, **Enter** or **Esc** to go straight to the paper. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 28 possible follow-up clippings.
+- **WASD** moves or drives. Drag to look, or use the arrow keys.
+- **Shift** sprints on foot. In a vehicle it holds you to 40 mph.
+- **C** crouches, **X** crawls, and **Space** jumps, vaults or brakes.
+- **E** does whatever is offered. **Tab** switches between actions.
+- **M** map, **I** pack, **R** radio, **J** notebook.
+- **V** switches the view, **Q** looks back and **F** works the lights. Hold **Z** or the right mouse button to look through binoculars once you’ve found a pair.
+- Press **1** through **4** to choose a reply in a conversation.
+- **H** opens the guide. **Esc** or **P** pauses. You can save and leave from there.
 
-**Ronnie’s card** is an optional errand. Look by the cash register inside the Silver Star Diner in the first town. The driver’s bowling friends are passing a card around. Each county gives you a list of three names. Pin a name from the card, the map, your pack or the notebook. When you meet someone on your list, ask for a signature in place of a favor. Each signature is worth 250 points. Carry all three over the line for another 500 and choose your own message. The run log saves the signatures you’ve collected across counties.
+On a touchscreen use the left pad to move, drag the world to look and tap **Low** to crouch, crawl or stand. On a controller, use the sticks to move and look, **A** to interact, **X** to crouch and **Y** to change the view.
 
-Check **R** after a local KCLN bulletin. If you heard about someone who’s available, you can mark their address from the radio log. A pocket radio or the radio in a pickup, sedan or organ van picks up 870 AM. Listen as the signal fades near the county line.
+## Staying out of sight
 
-Look for Paulette Greer outside the hardware store across from First Chapel. Once you’ve met her, check the notebook for a chance to talk again. What you decide changes both the manhunt and what the Register prints.
+- In ordinary clothes, in a vehicle nobody has reported, a passing patrol may miss you. Keep right and hold **Shift**. In **All points**, they already know your face.
+- A deputy on foot can recognize you even at 40 mph. When you're warned about one, turn off before you get close.
+- A cruiser on your tail can keep up on a straight road. Leave the pavement and put trees or a building between you. Watch for fences and ditches.
+- Watch the deer along field edges and the herons at the water. Crouch to get close. If they bolt while you’re still, listen for a dog or a passing engine.
+- On foot near the tracks, a boxcar blocks a deputy's view. It doesn't block the helicopter's.
 
-On an open road near the edge of the county, look for a patrol car with its lights on and a warning triangle behind it. You can drive past, get out to talk or come back later. If you miss the turn, **J** lets you mark the spot.
+## Driving
 
-Saves and the last 30 results stay in the current browser. Opening a scenario link with an unfinished run takes you to the title screen. You can continue or confirm a new run. Keep the game open in one tab to avoid conflicting saves. For a lower graphics load, select **Performance** in Settings before starting. The game features lightning and flashing beacons, which you can turn off in Settings.
+- **V** puts you behind the wheel of a pickup, sedan or van. **I** opens the glove box. Hold **Q** for a look behind you. The wipers start in rain. For a hood view, turn off **Dashboard in driver’s view** in Settings.
+- Pin a stop on the map and a handwritten card above the speedometer counts the crossroads and calls your turn about 490 feet ahead. Green marks the road on the big map, gold on the small one. Dots mark the last stretch on foot. It folds away when you clear the pin or get out. Pin **County line** to follow your road to the edge.
+- Traffic stops at stop signs, so watch for brake lights.
+- At a railroad crossing, the bell sounds before the arms come down. While a train is loading at the elevator, that crossing stays closed. Use the next road over.
+- Low on gas? The map shows the nearest can or pump. At a station, stop between the red pumps and press **E**. You can ask for credit, or take a tank and risk being reported. If the attendant hands you a broom, sweep the three marked spots and get back in the driver's seat for your gas.
+
+## The river
+
+- Follow the buoys. The current runs south, and in **Flash flood** it's up to three times as fast.
+- Before a bridge watch, turn off the light with **F** and build up speed. About 250 feet out, you'll be told to let go of the throttle. Drift under, then tap the throttle if the skiff slows to a crawl.
+- If a patrol boat comes after you, hold the bank you're told to, then cut across when you're told to. Three close cuts can run it aground.
+- In **All points**, a second boat sweeps the river past the bridges. Keep to the bank opposite its searchlight.
+- You can always beach the skiff and walk.
+- Watch your stamina and warmth in the water. A long swim can leave you freezing in about a minute. Get inside or into a vehicle to warm up, even after you reach dry land.
+
+## People and stories
+
+- **Who opened the door?** Ask around, follow the clues in your notebook, and call the Register from a payphone. Three separate accounts make the front page.
+- **Ronnie's card.** Look by the cash register in the Silver Star Diner. Each county gives you three names. Get a signature in place of a favor, for 250 points each. Carry all three over the line for another 500, then choose a message for Ronnie.
+- **Paulette Greer** is outside the hardware store across from First Chapel. What you decide with her changes the manhunt and the paper.
+- **A patrol car with its lights on** and a warning triangle behind it, out near the edge, is worth stopping for. Or drive past.
+- **Farm stands** have red-striped awnings. Eat something, or leave your packed lunch for the next person.
+- **KCLN, 870 AM.** A pocket radio or the radio in a pickup, sedan or organ van picks up the local news. Press **R** after a bulletin to pin the person’s address if they’re around.
+
+## After your run
+
+When you get clear, the last radio call plays as you leave. Pressing **Skip**, **Enter** or **Esc** takes you straight to the paper. From there you can open the score or replay the search. Choose **Save paper** to download the edition with your photo, route and county seed as a PNG. The run log keeps your signatures and the 28 follow-up clippings you can collect.
+
+## Saves and settings
+
+Your save and your last 30 results stay in this browser. Keep the game open in one tab. Opening a scenario link with an unfinished run lets you continue it or confirm a fresh start. Older saves keep their original roads and addresses. Start fresh to see all the new farm stands.
+
+Distances appear in feet and miles. Turn on **Distances in meters and kilometers** in Settings to switch. The speedometer stays in mph.
+
+If it runs slowly, choose **Performance** in Settings before you start. The game has lightning and flashing beacons, and you can turn both off in Settings.
 
 ## About
 
