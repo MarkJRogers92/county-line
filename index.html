@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+ <meta name="theme-color" content="#0d171c">
+ <meta name="description" content="September 1997. The transport van has overturned on Route 17. Cross the county line before the search closes in. A single-player backroads manhunt.">
+ <link rel="icon" href="./mark.svg">
+ <title>County Line · A backroads manhunt</title>
+ <link rel="preload" as="image" href="./title.webp" fetchpriority="high">
+  <script type="module" crossorigin src="./assets/index-DcMSJ1cK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CeuXAFCg.css">
+</head>
+<body>
+ <canvas id="world" tabindex="-1" aria-label="County Line game world"></canvas>
+ <div id="title" class="cover">
+  <div class="titlepage">
+   <div class="byline"><img src="./mark.svg" alt="Route 17"><span>September 1997</span><i></i><span id="county-name">Clarke County</span></div>
+   <h1 aria-label="County Line">County<br><em>Line</em></h1>
+   <p id="pitch">The prison van rolled on Route 17. Reach the county line before the search closes in.</p>
+   <div id="choices">
+    <button class="primary" id="continue" data-action="continue" hidden><span>Continue run</span><b>→</b></button>
+    <button class="primary" id="start" data-action="start"><span>Start a run</span><b>→</b></button>
+    <button class="scenario" data-action="cases"><span id="scenario-label">The wreck</span><span id="scenario-place">Dusk · Rain</span><b>›</b></button>
+   </div>
+   <div id="loading" hidden><div class="caps"><span id="load">Reading the county</span><span id="percent"></span></div><div class="meter"><div></div></div><p id="loading-tip"></p></div>
+  </div>
+  <footer>
+   <div><button data-action="help">How to play</button><button data-action="settings">Settings</button><button data-action="records">Run log</button><button data-action="credits">Credits</button></div>
+   <span class="edition">Single player &nbsp; / &nbsp; <span id="version"></span></span>
+  </footer>
+ </div>
+ <div id="hud" hidden>
+  <div id="status" class="tag">
+   <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+   <strong id="state">Unseen</strong><div id="detector"><div></div></div>
+  </div>
+  <div id="time" class="tag"><strong id="clock"></strong><span id="weather"></span></div>
+  <div id="bearing" class="tag"></div>
+  <div id="pin" hidden><div></div><span></span></div>
+  <div id="notice" role="status" hidden></div>
+  <div id="tip" hidden></div>
+  <div id="bottom">
+   <div class="radar"><canvas id="radar" aria-label="Local map"></canvas></div>
+   <div id="life">
+    <div id="vital-title"></div>
+    <div class="bar" id="health"><span>Health</span><i></i></div>
+    <div class="bar" id="stamina"><span>Stamina</span><i></i></div>
+    <div id="stance"></div>
+   </div>
+  </div>
+  <div class="messages">
+  <div id="radio-toast" aria-live="polite" hidden><strong></strong><span></span></div>
+  <div id="prompt" hidden><kbd>E</kbd><strong></strong><small></small></div>
+  </div>
+  <div id="touch">
+   <div class="touchmenu"><button data-action="pause" aria-label="Pause">Ⅱ</button><button data-action="map">Map</button><button data-action="bag">Bag</button><button data-action="view">View</button></div>
+   <div id="stick"><i></i></div>
+   <div class="pad"><button data-pad="run">Run</button><button data-pad="crouch">Low</button><button data-pad="jump">Jump</button><button data-pad="action">Use</button></div>
+  </div>
+  <div class="quick"><button data-action="map"><kbd>M</kbd> Map</button><button data-action="bag"><kbd>I</kbd> Pack</button><button data-action="radio"><kbd>R</kbd> Radio</button><button data-action="pause"><kbd>Esc</kbd> Pause</button></div>
+  <div id="vignette"></div>
+ </div>
+ <section id="overlay" hidden></section>
+ <noscript>County Line needs JavaScript to play.</noscript>
+</body></html>

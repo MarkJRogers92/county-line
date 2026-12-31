@@ -1,0 +1,182 @@
+COUNTY LINE
+A backroads manhunt
+
+A game by Mark Rogers
+Game development and testing with Codex
+County stories, KCLN copy, additional development and testing with Claude
+
+Built with Afterglow and Three.js. The county uses the Supercell town,
+rail and farm kits. The search helicopter and hounds were made in Blender.
+The patrol car, deputy and civilian bases were made with Meshy. The civilian
+rigs were adapted from The Last Summer. Key art made with OpenAI image
+generation. Cinder Road, radio performances and ambience made
+with OpenAI Sound. Additional sounds play through the Web Audio API.
+
+People, agencies, businesses, broadcasts and events are fictional.
+
+FONTS AND MATERIALS
+
+Barlow Condensed by Jeremy Tribby and the Barlow Project authors.
+Copyright 2017 The Barlow Project Authors, https://github.com/jpt/barlow
+Licensed under the SIL Open Font License 1.1, included in fonts/OFL.txt.
+
+Field and road surfaces from Poly Haven. CC0 1.0.
+https://polyhaven.com/a/aerial_grass_rock
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+SOFTWARE NOTICES
+
+Afterglow includes material adapted from these MIT-licensed projects.
+neon-zenith, Copyright (c) 2026 Bill Chan
+ponlai, Copyright (c) 2026 Hubery
+Claude-of-Duty, Copyright (c) 2026 mshumer
+Blender production tools include blender-modeler by Cale Briscoe.
+
+MIT License
+
+Copyright (c) 2026 Cale Briscoe
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+three
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+three-gtvbao
+
+MIT License
+
+Copyright (c) 2026 norio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This library started from SSGINode.js in the three.js examples
+(https://github.com/mrdoob/three.js, MIT License, Copyright (c) 2010-2026
+three.js authors), itself a port of SSRT3 by Olivier Therrien
+(https://github.com/cdrinmatane/SSRT3, MIT License).
+
+The horizon CDF remaps and the view-vector slice frame follow GT-VBAO by
+Mirko Salm (TinyTexel), https://www.shadertoy.com/view/XXGSDd, released under
+a dual CC0 1.0 / MIT license.
+
+The depth-MIP prefilter follows XeGTAO by Intel
+(https://github.com/GameTechDev/XeGTAO, MIT License).
+
+
+@pmndrs/upscaler
+
+MIT License
+
+Copyright (c) 2026 Dennis Smolek
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+The WGSL EASU and RCAS shaders in packages/core/src/shaders/ are derived from AMD's
+FidelityFX Super Resolution (ffx_fsr1.h), and the temporal pipeline follows
+the architecture of FidelityFX Super Resolution 2/3:
+
+Copyright (c) 2021-2023 Advanced Micro Devices, Inc. All rights reserved.
+Released under the MIT License:
+https://github.com/GPUOpen-Effects/FidelityFX-FSR
+https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK
+
+
+@pmndrs/downsampler
+
+MIT License
+
+Copyright (c) 2026 Poimandres
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
