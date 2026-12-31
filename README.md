@@ -8,7 +8,9 @@ You have to get out of the county. Take a chance on a stranger, catch the westbo
 
 ## First run
 
-Pick **The wreck** for the dusk opening or **Short county** for a closer boundary. Pick up the scanner with **E**, cross the fence and look for work clothes. Open the map with **M**. You can pin a destination or mark a spot yourself.
+Pick **The wreck** for the dusk opening or **Short county** for a closer boundary. Take a moment to look around. The search waits for your first move or action, except in **All points**.
+
+Pick up the scanner with **E**, then inspect the papers, back doors and front wheels before you go. Get to the farmhouse for work clothes. Open the map with **M** to pin a destination or mark a spot yourself.
 
 - **WASD** moves or drives. Drag to look or use the arrow keys.
 - **Shift** sprints. **C** crouches, **X** crawls and **Space** jumps, vaults or brakes.
@@ -17,9 +19,15 @@ Pick **The wreck** for the dusk opening or **Short county** for a closer boundar
 - **V** switches the view, **Q** looks back and **F** switches lights.
 - **Esc** pauses. You can save and return to the title from there.
 
-On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Two sightings will stop the train. Use **E** to get down before deputies board.
+Talk to the vet by the first red barn. Giving her a hand changes the farm. Asking for a ride sends a driver to the old weigh station. Listen for them on CB 14 with the scanner or from a pickup. The map shows how long they’ll wait.
 
-In the skiff, follow the channel buoys. When you see a bridge watch, build up speed, turn off the light, and release the throttle to coast. If a patrol boat pulls out, try to put a bend between you.
+The first train in **The wreck** leaves the elevator 3 minutes and 40 seconds after you start moving. The pickup in the yard is running on reserve. There's a gas can on the table inside the red barn. When you're in the truck, open your pack and use the can. Drive north, stop at the grain elevator, get out and approach a boxcar. You have a last chance to climb on as the train starts to move.
+
+On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Watch for a second light at the last crossing. Two sightings will stop the train. Use **E** to get down before deputies board.
+
+In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, try to put a bend between you.
+
+Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone to file up to three accounts. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps any follow-up clippings you collect.
 
 Saves and the last 30 results stay in the current browser. Starting over replaces the active run. For a lower graphics load, select **Performance** in Settings before starting. The game features lightning and flashing beacons, which you can turn off in Settings.
 
