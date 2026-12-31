@@ -33,11 +33,15 @@ A deputy on foot can recognize your face even at 40 mph. Look for the warning if
 
 Low on fuel? Open the map for the nearest gas can or pump. When the engine dies, the map marks a can, then leads you back to the vehicle. At a service station, stop between the red pumps under the canopy and press **E**. Ask for a tank on credit or risk a report to dispatch. If the attendant hands you a broom, get out, sweep the three marked spots and return to the driver's seat to claim your tank.
 
+Watch the brake lights at stop signs. At a railroad crossing, a bell sounds before the arms come down. When a train is loading at the elevator, the main crossing stays closed. Use the road one section over to get around it. On foot, a boxcar can break a deputy’s line of sight. The helicopter can still see you.
+
+Look for a farm stand on the map or watch for red-striped awnings along the north–south roads. Get out and read the notebook. Take a bite to restore energy or leave a packed lunch for the next person. Check the Register after your run. Some stretches have a series of four red signs with a rhyme. You’ll find the new farm stands and signs on a fresh run. Earlier saves keep their original roads.
+
 On the freight, hold **Shift** or tap **Fast** to pass time. The clock returns to normal before each search. Crouch and move to the far side when prompted. Watch for a second light at the last crossing. Two sightings will stop the train. Use **E** to get down before deputies board.
 
 In the skiff, follow the channel buoys. When you see a bridge watch, press **F** to turn off the light and build up speed. Release the throttle when prompted, about 75 metres before the bridge. The current runs south, up to three times as fast in **Flash flood**. If you slow to a crawl, tap the throttle briefly. If a patrol boat pulls out, hold the indicated bank, then cut to the other side when prompted. Three close cuts can run the launch aground. In **All points**, watch for a second crew sweeping the river beyond the bridges. Hug the bank opposite its searchlight and let the current carry you by. You can also beach the skiff and leave on foot.
 
-Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone. Three separate accounts make the front page. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 24 possible follow-up clippings.
+Open the notebook with **J** to follow the clues. Ask around and call the Register from a payphone. Three separate accounts make the front page. Check the front page after your run, then open the score breakdown or replay the search. The run log keeps your collection of 26 possible follow-up clippings.
 
 **Ronnie’s card** is an optional errand. Look by the cash register inside the Silver Star Diner in the first town. The driver’s bowling friends are passing a card around. Each county gives you a list of three names. Pin a name from the card, the map, your pack or the notebook. When you meet someone on your list, ask for a signature in place of a favor. Each signature is worth 250 points. Carry all three over the line for another 500 and choose your own message. The run log saves the signatures you’ve collected across counties.
 
