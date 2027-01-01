@@ -6,6 +6,17 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 2.9 · Play the Wire
+
+Outsmart the search, mark up the survey map, and share your county.
+
+* **Swap license plates:** Carry a **tire iron** beside a parked car or truck to unscrew its plate and fit it onto another vehicle. Swapped plates update the 3D bumper and break old BOLO matches; missing plates raise suspicion at road checks.
+* **Decoy payphone tips:** From a service station payphone, call in a fake sighting to pull a free patrol toward the opposite quadrant. Calling from deep inside an active Level 2+ search circle risks a trace.
+* **Deputy specialties:** **R** shows each officer's specialty badge. `Roads` units read plates farther out and run intersection cutoffs; `Tracker` units spot discarded evidence and outdoor cover farther away.
+* **Road-check cover stories:** Carrying a hot diner delivery, driving the Greer organ van or a work truck, keeping a motel key, or holding a filed Register account helps you bluff partial matches and worn vehicles below 10 mph. Missing plates still fail inspection.
+* **Pencil marks & annotated replay:** Stamp `✓ Clear`, `✕ Warn`, `◆ Stash`, or `? Doubt` directly on the county map (**M**). Marks save with your run and show in the pursuit replay, alongside causal pins (`informant`, `plate`, `evidence`, `decoy`, `alibi`) and a **Closest call** jump button.
+* **Daily County, Almanac & Analog mode:** Try today's rotating **Daily county** seed from the title screen, hit **Copy link** on the newspaper to share any run, browse your cross-mode checklist in **Run log**, or toggle **Analog navigation** in Settings to hide floating outdoor pins and hints.
+
 ## 2.8 · False Friends
 
 A spare shirt doesn’t buy silence. Someone can help you, then phone the sheriff once you leave. Watch how they act, listen to the scanner and decide when to walk away. Familiar faces can make different choices on a fresh run. Saving keeps the same people and the same county.

@@ -8,8 +8,8 @@
  <link rel="icon" href="./mark.svg">
  <title>County Line · A backroads manhunt</title>
  <link rel="preload" as="image" href="./title.webp" fetchpriority="high">
-  <script type="module" crossorigin src="./assets/index-oK89jHMo.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CLayKIpr.css">
+  <script type="module" crossorigin src="./assets/index-Ld3pZXU1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DIoI0ym_.css">
 </head>
 <body>
  <canvas id="world" tabindex="-1" aria-label="County Line game world"></canvas>
@@ -25,6 +25,7 @@
     <button class="primary" id="continue" data-action="continue" hidden><span>Continue run</span><b>→</b></button>
     <button class="primary" id="start" data-action="start"><span>Start a run</span><b>→</b></button>
     <button class="scenario" data-action="cases"><span id="scenario-label">The wreck</span><span id="scenario-place">Dusk · Rain</span><b>›</b></button>
+    <button class="scenario daily" id="daily" data-action="daily"><span id="daily-label">Daily county</span><span id="daily-place"></span><b>›</b></button>
    </div>
    <div id="loading" hidden><div class="caps"><span id="load">Reading the county</span><span id="percent"></span></div><div class="meter"><div></div></div><p id="loading-tip"></p></div>
   </div>
@@ -40,7 +41,7 @@
   <div id="window-view" hidden aria-hidden="true"></div>
   <div id="status" class="tag">
    <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-   <strong id="state">Unseen</strong><div id="detector"><div></div></div>
+   <strong id="state">Unseen</strong><span id="scanner-led" hidden aria-hidden="true"></span><div id="detector"><div></div></div>
   </div>
   <div id="time" class="tag"><strong id="clock"></strong><span id="weather"></span></div>
   <div id="bearing" class="tag"></div>
