@@ -6,6 +6,16 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 3.0 · Storm & Signal
+
+Sound, scent, and weather become real parts of the hunt.
+
+* **Acoustic stealth & storm masking:** Sprinting on gravel or asphalt, slamming car doors, starting engines, unscrewing plates, and prying the skiff lock draw nearby ground units to investigate without automatically spotting you. Thunderclaps, heavy rain, and passing freight trains mask noise—time loud moves with the storm.
+* **Indoor distractions & K-9 porch tracking:** Inside a house, turn up the **TV** or run the **faucet** to draw a searching deputy into the wrong room while you slip out. If you enter a building with an unwashed scent trail, a K-9 can track you right to the porch and alert dispatch.
+* **Richer audio from cover:** Hear muffled rain on tin barn roofs versus farmhouses, quiet deputy handset chatter outside culverts and parked cars, a close-range tension pulse when hiding near searchers, and a dedicated ignition cue.
+* **County rules (mutators):** Open **Starting points** to enable score-multiplying rules—*No scanner (+25%)*, *Relentless storm (+20%)*, *Thin tank (+15%)*, *Suspicious county (+25%)*, *Analog rules (+20%)*, and *One shot (+25%)*. Active rules are saved and included in **Copy link**.
+* **Offline PWA & JSON backup:** Install County Line for offline play via the web manifest and service worker. In **Settings**, export or import a JSON backup of all saves, preferences, clippings, signatures, and run log records.
+
 ## 2.9 · Play the Wire
 
 Outsmart the search, mark up the survey map, and share your county.

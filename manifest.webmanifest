@@ -1,0 +1,18 @@
+{
+  "name": "County Line",
+  "short_name": "County Line",
+  "description": "1997. The transport van has overturned on Route 17. Cross the county line before the search closes in.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d171c",
+  "theme_color": "#0d171c",
+  "icons": [
+    {
+      "src": "./mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
