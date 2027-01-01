@@ -6,6 +6,16 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 2.8 · False Friends
+
+A spare shirt doesn’t buy silence. Someone can help you, then phone the sheriff once you leave. Watch how they act, listen to the scanner and decide when to walk away. Familiar faces can make different choices on a fresh run. Saving keeps the same people and the same county.
+
+* Ask a resident for a quiet road out. The pin is a claim. Some point you straight at the sheriff. A scanner lets you check the tip from farther away.
+* Look for a striped gate and a cruiser near the line. In fresh clothes, take an unreported vehicle below **15 mph** before the stop. If you match dispatch’s description, try another road. The map marks checks you’ve found.
+* Don’t ram the barrier. Back up or get out if the deputy closes in. Lose a close, sustained patrol tail before you cross by road. The old milk route, river, freight and fields still offer other ways out.
+
+The new route slip, illustrated field notes and radio captions carry the same 1997 county artwork from the title screen into the run.
+
 ## 2.7 · County Character
 
 Look for painted house numbers, porch trim, roof dormers, station signs and barn quilts as you find your way back to a safe house. Inside, families keep different quilts, family portraits, county fair trophies and radios. The seed keeps each address familiar on a return visit.
