@@ -57,6 +57,12 @@ Mark **Juniper Landing** on the map. Look inside the boathouse for the key, walk
 
 On a touchscreen use the left pad to move, drag the world to look and tap **Low** to crouch, crawl or stand. On a controller, use the sticks to move and look, **A** to interact, **X** to crouch and **Y** to change the view.
 
+## Searching a building
+
+Press **E** at the door. **V** switches between an overhead view and looking around at eye level. Inside, walk up to a counter or table to see what you can take. Use **Tab** to switch between nearby actions.
+
+Each address keeps its layout when you revisit the same county. Look for wardrobes in houses, gear lockers at the marina and hay bales in barns. The doormat marks the way out.
+
 ## Staying out of sight
 
 - On foot, tall corn gives you the most cover. Look for ferns and dark scrub in the woods next, then golden wheat. Low rows of soy give you the least cover of the four. Yards and sprinkler tracks leave you exposed.
