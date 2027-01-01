@@ -4,21 +4,44 @@
 
 The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in the grass. One farmhouse still has its lights on.
 
-You have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
+In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
+
+## The Truth
+
+Select **Story** on the title screen for an eight-chapter investigation. At the wreck, press **E** twice to pick up the scanner and read the transport sheet. Head to the lit house across the field. Answer the kitchen phone and choose who Verna should call. The case file opens with **J** or a tap on your current objective. Select the lead to put it back on your map after a detour.
+
+You can head for the county line at any time. Stay longer to compare the garage records with the court’s copy, bring a storm-damaged relay back online and decide what to give the editor. What you sign, what you keep and who you protect affect which offers you get. Follow the final instructions after making your choice. The hearing and both surrender routes ask for a final confirmation.
+
+Six endings have different front pages and follow-ups. In Story, every chapter reached and piece of evidence adds to your score. If you get caught, **Retry chapter** on the newspaper returns to the latest chapter you started in this session, or your last Continue point. Your last 30 results include a checklist of the endings you’ve reached. Classic and Story share one active save.
 
 ## Pick a start
 
 | Start | What changes |
 | --- | --- |
+| [The Truth](https://markjrogers92.github.io/county-line/?play=story) | Follow the blank line on the transport sheet. Choose who to trust and what goes to press. |
 | [The wreck](https://markjrogers92.github.io/county-line/?play=dusk) | A rainy evening and a little time to decide. |
 | [Short county](https://markjrogers92.github.io/county-line/?play=short) | The same back roads with a closer boundary. |
 | [All points](https://markjrogers92.github.io/county-line/?play=hot) | Daylight. Every patrol already has your description. |
 | [Blackout](https://markjrogers92.github.io/county-line/?play=night) | Fog, a flashlight and a train leaving at midnight, 3:18 into the run. |
 | [Flash flood](https://markjrogers92.github.io/county-line/?play=flood) | Start before dawn. The storm lasts ten minutes and the river runs fast. |
+| [The loaner](https://markjrogers92.github.io/county-line/?play=trails) | A battered ATV at Bell Motor Repair. Fit a spare or try the yellow motorcycle. |
+| [Room for the night](https://markjrogers92.github.io/county-line/?play=haven) | A motor lodge, an injured ankle and a storm. See if you can earn a room and dry out. |
 | [On the wire](https://markjrogers92.github.io/county-line/?play=wire) | A witness reported the car. Check dispatch and decide when to switch vehicles. |
 | [The knock](https://markjrogers92.github.io/county-line/?play=knock) | Inside the Sutton farmhouse at dusk. A patrol is already outside. |
 
 Use **County seed** to revisit a map, or **Shuffle** for a different one. The original county is **1997**.
+
+## Back Roads
+
+Open **County services & trail vehicles** on the map to mark the clinic, courthouse, sheriff’s office, newspaper, garage, nearest ATV or trail bike. Walk to the desk inside each building and press **E**. The clinic treats injuries. The editor can file accounts. The sheriff asks twice before ending a run.
+
+Use **I** while seated for repairs, cargo, fuel and heat. **G** starts or stops the engine. **[** and **]** toggle turn signals. Select news, road chatter or weather with **R**. Big impacts break lights, crack glass and puncture tires. An engine with a radiator leak heats up under load. Stop and let it cool before restarting. Use a tire iron to fit your spare or pull up to Bell Motor Repair for a $4 service. Each vehicle keeps its own luggage.
+
+## Life on the Run
+
+Open your pack with **I**. Water, first aid and lunches take one slot each. Clothes and fuel take two. A rucksack doubles your five slots. Drink at kitchen taps or registers. A wet shirt gets cold, so dry off indoors or change clothes. First aid treats a sprained ankle or bruised ribs. Try the clothing rack inside an open hardware shop for boots, glasses, a cap and a waxed raincoat.
+
+Open your pack on the ground floor of Sutton place for a free key. Each motor lodge charges $3 for the run, waived if you delivered a meal in town. You can earn $3 folding laundry there. Each room has its own locker and water supply. The safe house list in your pack can mark a room on the map. Rest for twenty minutes or sleep for an hour to heal an injury. The search and trains keep moving. Move or press **E** to wake early.
 
 ## The Manhunt
 
@@ -74,9 +97,9 @@ Mark **Juniper Landing** on the map. Look inside the boathouse for the key, walk
 - **Shift** sprints on foot. In a vehicle it holds you to 40 mph.
 - **C** crouches, **X** crawls, and **Space** jumps, vaults or brakes.
 - **E** does whatever is offered. **Tab** switches between actions.
-- **M** map, **I** pack, **R** radio, **J** notebook.
+- **M** map, **I** pack, **R** radio, **J** notebook or story case file.
 - **V** switches the view, **Q** looks back and **F** works the lights. Hold **Z** or the right mouse button to look through binoculars once you’ve found a pair.
-- Press **1** through **4** to choose a reply in a conversation.
+- Press **1** through **5** to choose a reply in a conversation.
 - **H** opens the guide. **Esc** or **P** pauses. You can save and leave from there.
 
 On a touchscreen use the left pad to move, drag the world to look and tap **Low** to crouch, crawl or stand. On a controller, use the sticks to move and look, **A** to interact, **X** to crouch and **Y** to change the view.
@@ -130,7 +153,7 @@ When you get clear, the last radio call plays as you leave. Pressing **Skip**, *
 
 ## Saves and settings
 
-Your save and your last 30 results stay in this browser. Keep the game open in one tab. Opening a scenario link with an unfinished run lets you continue it or confirm a fresh start. Older saves keep their original roads and addresses. Start fresh to see all the new farm stands.
+Your save and your last 30 results stay in this browser. Keep the game open in one tab. Opening a scenario link with an unfinished run lets you continue it or confirm a fresh start. Older saves keep their original roads and addresses. Start fresh to see the new services and trail vehicles.
 
 Distances appear in feet and miles. Turn on **Distances in meters and kilometers** in Settings to switch. The speedometer stays in mph.
 
