@@ -59,6 +59,7 @@ On a touchscreen use the left pad to move, drag the world to look and tap **Low*
 
 ## Staying out of sight
 
+- On foot, tall corn gives you the most cover. Look for ferns and dark scrub in the woods next, then golden wheat. Low rows of soy give you the least cover of the four. Yards and sprinkler tracks leave you exposed.
 - In ordinary clothes, in a vehicle nobody has reported, a passing patrol may miss you. Keep right and hold **Shift**. In **All points**, they already know your face.
 - A deputy on foot can recognize you even at 40 mph. When you're warned about one, turn off before you get close.
 - At night, driving with your lights off (**F**) makes you harder to spot from a distance.
