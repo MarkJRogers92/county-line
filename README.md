@@ -15,8 +15,24 @@ You have to get out of the county. Trust a stranger, catch the westbound freight
 | [All points](https://markjrogers92.github.io/county-line/?play=hot) | Daylight. Every patrol already has your description. |
 | [Blackout](https://markjrogers92.github.io/county-line/?play=night) | Fog, a flashlight and a train leaving at midnight, 3:18 into the run. |
 | [Flash flood](https://markjrogers92.github.io/county-line/?play=flood) | Start before dawn. The storm lasts ten minutes and the river runs fast. |
+| [On the wire](https://markjrogers92.github.io/county-line/?play=wire) | A witness reported the car. Check dispatch and decide when to switch vehicles. |
+| [The knock](https://markjrogers92.github.io/county-line/?play=knock) | Inside the Sutton farmhouse at dusk. A patrol is already outside. |
 
 Use **County seed** to revisit a map, or **Shuffle** for a different one. The original county is **1997**.
+
+## The Manhunt
+
+With the scanner in your pack, press **R** for county dispatch. Compare the vehicle lookout with your own plate. A witness might only have the color. An officer in front of or behind you can read part or all of your registration. Choose **View map** to see the search radius. It grows as a lead ages and tightens around fresh reports.
+
+After you get away, a deputy can still spot your abandoned car, a discarded uniform or damage from a crash. Check the incident log, tune in to KCLN or switch on a television for local news.
+
+Approach a deputy on foot and press **E** to talk. A change of clothes, a meal delivery or an account filed with the Register can help you explain yourself. A pass is temporary and applies to that officer alone. Surrender ends the run after a separate confirmation.
+
+## Behind Closed Doors
+
+At a doorway, press **Tab** to cycle through actions and **E** to choose one. You can bolt the door, turn off the lights or check the porch. Walk to a back window to draw the blinds or climb out onto dry ground. Investigate cupboards, dressers and refrigerators. A full bag leaves the supplies where they are.
+
+Try the stairs in farmhouses, ranch houses and barns. Deputies can follow a sighting to a door, knock and search each floor. They need to see you and get close to arrest you. Break sight before hiding, switch off your flashlight with **F** and use **V** to watch from cover. The search keeps moving while you look out a window.
 
 ## Living County
 
