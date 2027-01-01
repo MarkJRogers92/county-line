@@ -18,6 +18,14 @@ You have to get out of the county. Trust a stranger, catch the westbound freight
 
 Use **County seed** to revisit a map, or **Shuffle** for a different one. The original county is **1997**.
 
+## Living County
+
+Open the **Town guide** from your map (**M**) or pack (**I**). It starts in the nearest town. Use the arrows to browse the others. Pick a business to mark its door, then walk up to the counter inside and press **E**. Use **Tab** to switch between nearby actions and **V** to look around.
+
+Each town has its own shopfronts, diner special and hardware deal. Watch the booths fill at lunch and supper, cross paths with the workers on their way home, or ask a neighbor about the town. The hours in the guide tell you when someone is on duty. You can still enter an empty building.
+
+You start with **$8**. Coffee warms you up and restores energy. A boxed special travels in your pack. Ask the cook for a delivery, take the hot meal to the marked register and collect **$5**. After closing, leave it by the till. Your pack always has the delivery address. Finish the errand and coffee is on the house at that diner for the rest of the run.
+
 ## Your first five minutes
 
 1. Pick **The wreck**, or **Short county** for a closer boundary. Take your time looking around. The search waits for your first move or action, except in **All points**.
