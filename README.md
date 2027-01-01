@@ -6,6 +6,23 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 2.5 · The Night Shift
+
+Select **Shift**, choose a service and press **Start night shift**. Your shift begins at 9:45 PM. Three calls are waiting and two more will come over the radio. Finish three yourself to see your call log, pay and route in the county newspaper.
+
+| Service | First call |
+| --- | --- |
+| [Fire · Engine 6](https://markjrogers92.github.io/county-line/?play=fire) | Park near Sutton place. Get out and approach the house. Press E to open the hose, stay close until the fire is out, then lead the resident back to the engine. |
+| [EMS · Medic 4](https://markjrogers92.github.io/county-line/?play=ems) | Check the driver at a crash, prepare the stretcher and walk back to the ambulance. Load the patient and drive to the clinic for handoff. |
+| [Patrol · Unit 12](https://markjrogers92.github.io/county-line/?play=patrol) | Switch on the light bar and stay within 45 metres of the white sedan. When the driver stops, park, step out and inspect the car. |
+| [Roadside · Wrecker 8](https://markjrogers92.github.io/county-line/?play=tow) | Park near the stranded car, get out and attach the jump pack. Wait for the ignition prompt. On a recovery call, back the truck up to the wreck and hook the winch from the cab. |
+
+**R** or **J** opens dispatch. **M** opens the map. Choose a different call before starting work, or send mutual aid to one waiting call per shift. A quick response pays $5 extra. Late calls still pay the base rate. Press **L** for warning lights, **Y** for the siren and **V** for the cab view. Brake with **Space**. Use **E** for the action shown on screen, including getting in and out.
+
+Choose spring for a bus evacuation on the opening call list. Bring your vehicle to the flooded approach, account for the passengers, then escort the bus to First Chapel and wait for it to arrive. To play the other side of the incident, try [Flood diversion](https://markjrogers92.github.io/county-line/?play=detour&season=spring) in Classic. One patrol is helping at the river, and the low bridges are closed.
+
+All modes share a single active save. Choose **Continue** to return to it.
+
 ## The Truth
 
 Select **Story** on the title screen for an eight-chapter investigation. At the wreck, press **E** twice to pick up the scanner and read the transport sheet. Head to the lit house across the field. Answer the kitchen phone and choose who Verna should call. The case file opens with **J** or a tap on your current objective. Select the lead to put it back on your map after a detour.
