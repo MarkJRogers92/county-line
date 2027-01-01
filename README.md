@@ -6,6 +6,24 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 2.7 · County Character
+
+Look for painted house numbers, porch trim, roof dormers, station signs and barn quilts as you find your way back to a safe house. Inside, families keep different quilts, family portraits, county fair trophies and radios. The seed keeps each address familiar on a return visit.
+
+Parked cars now have readable plates that match dispatch. Look for roof racks, lumber, fishing boats and other loads when choosing a ride. The cab, paint and load stay with that vehicle. The extra cargo is scenery. Use the pack for usable supplies.
+
+## 2.6 · Back on the Run
+
+Select **Classic** and choose [Back on the Run](https://markjrogers92.github.io/county-line/?play=run) for a stormy night at the wreck with a working scanner. **The wreck** keeps the original dusk opening. In both, **M** opens the map and **Local leads** shows people, culverts and emergency scenes. **R** opens the scanner. A barn fire or a road accident can pull a cruiser off the search. That deputy can still spot you close to the scene.
+
+* Meet Pearl near the first culvert. Ask about the milk route, follow the white cans past the crossroads and cross the western county line. Asking a stranger to lie is a gamble.
+* Find Gus at the grain siding. Pay $2 or spend some stamina to buy 52 more seconds of loading time. Board the freight normally and crouch under the canvas. After two crossings you will need to dodge the searchlights yourself.
+* Bring a packed lunch or $3 to Nell at Reed landing. Board the spare skiff and take the river north or south. Both directions have patrols.
+
+Crouch with **C**, then press **E** beside a parked car or in dense undergrowth or standing corn. Stay dark and listen for dogs. At a dry culvert, press **E** to take cover and again to crawl under the road. Use **Tab** to select the other action. A blocked exit makes you wait. You can also climb to a barn loft and burrow into hay.
+
+A deputy can check a lookalike after a partial vehicle report. Officers who saw a fast car can head for the next intersection. Change direction after breaking contact and keep an ear on the radio.
+
 ## 2.5 · The Night Shift
 
 Select **Shift**, choose a service and press **Start night shift**. Your shift begins at 9:45 PM. Three calls are waiting and two more will come over the radio. Finish three yourself to see your call log, pay and route in the county newspaper.
@@ -36,6 +54,7 @@ Six endings have different front pages and follow-ups. In Story, every chapter r
 | Start | What changes |
 | --- | --- |
 | [The Truth](https://markjrogers92.github.io/county-line/?play=story) | Follow the blank line on the transport sheet. Choose who to trust and what goes to press. |
+| [Back on the Run](https://markjrogers92.github.io/county-line/?play=run) | A night storm, a live scanner and three local leads. |
 | [The wreck](https://markjrogers92.github.io/county-line/?play=dusk) | A rainy evening and a little time to decide. |
 | [Short county](https://markjrogers92.github.io/county-line/?play=short) | The same back roads with a closer boundary. |
 | [All points](https://markjrogers92.github.io/county-line/?play=hot) | Daylight. Every patrol already has your description. |
