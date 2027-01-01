@@ -4,22 +4,23 @@
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
  <meta name="theme-color" content="#0d171c">
- <meta name="description" content="September 1997. The transport van has overturned on Route 17. Cross the county line before the search closes in. A single-player backroads manhunt.">
+ <meta name="description" content="1997. The transport van has overturned on Route 17. Cross the county line before the search closes in. A single-player backroads manhunt.">
  <link rel="icon" href="./mark.svg">
  <title>County Line · A backroads manhunt</title>
  <link rel="preload" as="image" href="./title.webp" fetchpriority="high">
-  <script type="module" crossorigin src="./assets/index-D-8sFW31.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BZBFldu9.css">
+  <script type="module" crossorigin src="./assets/index-C7U2OKlY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DTz3gSSk.css">
 </head>
 <body>
  <canvas id="world" tabindex="-1" aria-label="County Line game world"></canvas>
  <div id="title" class="cover">
   <div class="titlepage">
-   <div class="byline"><img src="./mark.svg" alt="Route 17"><span>September 1997</span><i></i><span id="county-name">Clarke County</span></div>
+   <div class="byline"><img src="./mark.svg" alt="Route 17"><span id="date">July 1997</span><i></i><span id="county-name">Clarke County</span></div>
    <h1 aria-label="County Line">County<br><em>Line</em></h1>
    <p id="pitch">The prison van rolled on Route 17. Reach the county line before the search closes in.</p>
    <div id="choices">
-    <div id="modes" aria-label="Game mode"><button data-action="classic">Classic</button><button data-action="story-mode">Story <span>• The Truth</span></button></div>
+    <div id="modes" aria-label="Game mode"><button data-action="classic">Classic</button><button data-action="story-mode">Story <span>• The Truth</span></button><button data-action="patrol-mode">Sheriff</button><button data-action="fair-mode">County</button></div>
+    <div id="seasons" aria-label="Season"></div>
     <button class="primary" id="continue" data-action="continue" hidden><span>Continue run</span><b>→</b></button>
     <button class="primary" id="start" data-action="start"><span>Start a run</span><b>→</b></button>
     <button class="scenario" data-action="cases"><span id="scenario-label">The wreck</span><span id="scenario-place">Dusk · Rain</span><b>›</b></button>
@@ -32,6 +33,7 @@
   </footer>
  </div>
  <div id="hud" hidden>
+  <div id="frost" hidden></div>
   <svg id="cracked" hidden aria-hidden="true" viewBox="0 0 1000 600" preserveAspectRatio="none"><path d="M1000 170L946 181 894 165 856 192 804 202 776 231 741 224 626 276 585 265 523 303M858 0L852 32 869 118 839 146 856 192 821 241 826 311 797 361M711 81L769 131 832 164 856 192 885 224 947 233 999 266M917 50L888 114 856 192 886 257 884 294 930 343 913 416M1000 92L926 117 856 192 828 181 778 172M831 167L849 149 880 159 890 185 876 208 838 216 816 201 831 167M900 239L831 231 794 187 811 156 836 142 865 132 893 165 920 189 900 239"/></svg>
   <button id="chapter" hidden data-action="notes"><span></span><strong></strong></button>
   <div id="window-view" hidden aria-hidden="true"></div>

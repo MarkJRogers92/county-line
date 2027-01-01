@@ -164,3 +164,25 @@ If it runs slowly, choose **Performance** in Settings before you start. The game
 A single-player game by Mark Rogers. The characters, agencies and events are fictional. [Credits and software notices](https://markjrogers92.github.io/county-line/credits.txt) · [Barlow](https://markjrogers92.github.io/county-line/fonts/OFL.txt) · [Kalam](https://markjrogers92.github.io/county-line/fonts/OFL-Kalam.txt) · [Caveat](https://markjrogers92.github.io/county-line/fonts/OFL-Caveat.txt)
 
 This repository hosts the playable browser build.
+
+## 2.1 · Changing Seasons
+
+Choose a season under the game modes before starting a run. M opens Road watch. Pick a report to mark a detour, harvested field or fallen line. Spring rain closes low crossings. The other road bridges stay open. Summer brings deep cover, autumn combines remove it, and snow makes driving slippery. Cold engines take a moment to catch. Keep warm, watch your tracks and use E from the road to report damaged lines.
+
+## 2.2 · Both Sides of the Law
+
+Select Sheriff on the title screen. Drive east to the white sedan and press E to step out. L switches the light bar, Y controls the siren. R opens the mobile terminal with clickable controls, logged evidence and radio calls. Use M to tap the map and assign a search or road hold. E investigates, speaks to nearby witnesses or starts negotiations. K deploys your dog on foot, F lights the room. If a pickup flees, stay within 46 m with the light bar on until it stops. You can lose the case if it makes the county line first.
+
+## 2.3 · County Life
+
+Choose County for a Saturday without a manhunt. While free on foot outdoors, M lets you ride a shuttle to any of ten events. In other modes or while driving it sets a pin instead. Talk with E, accept work and follow both markers. At the marina, reel in on the splash. At the auction, choose a bid. Returning to a host after helping unlocks favors. Leaving a job costs trust. Shifts refresh after 80 seconds.
+
+Pick Saturday night in the starting points list or go to the grandstand. Hold W to accelerate, use A/D to choose your lane, and brake with Space before the tight ends. The oval guides you around the course. Steering and speed determine whether you can pass. E retires the car. Finish three laps for a purse and a personal best.
+
+## 2.4 · Life Behind the Wheel
+
+Choose County and open M outdoors on foot. In Vehicles & titles, pick a motor pool vehicle for a free shuttle. Other vehicles are marked on the map. Press E to board or get out, V for the cab and hold Q to look behind. Use G for the engine, F for headlights, [ and ] for indicators, U for wipers and R for music or local talk. In winter, give the engine a moment to start.
+
+Park and open I for switches and moving panels. Close the hood to drive. Earn money on shifts, at the oval or by giving someone a ride. Buy a title to keep track of your vehicle and unlock $2 paint jobs. Enclosed vehicles can also take a stripe. In a tow truck, reverse up to a parked vehicle and use Attach winch.
+
+Stop by a town event and choose Offer a lift in I. Follow the passenger's pin, then use I to drop them off for $9. To ride as a passenger yourself, mark a destination with M, stand next to a road and press T. E asks the driver to pull over. Once stopped, press E again to step out.
