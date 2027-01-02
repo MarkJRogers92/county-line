@@ -6,6 +6,12 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 4.1 · Long Shadows
+
+Barns, silos, hay bales and trees now cast shadows well past the yard. Wheat shows its rows from across the river, and the grass at your feet grows out of the soil. After dark the windows go dark too, street lamps fade softly into the air, and you can make yourself out in a lamplit room. Every town sign shows its full name.
+
+Browsers without WebGPU get their roads and fields back. In 4.0 the ground there turned flat grey on Medium and High. Low graphics keeps the shorter shadows for speed.
+
 ## 4.0 · One Long Night
 
 Choose **Classic → One Long Night** to start by the overturned van in the rain. A quiet escape keeps the search smaller. Sightings draw patrols to the roads around the last report. Listen for the handover at ten at night and six in the morning, or take advantage of a break while Air One refuels. You can cross the line at any time.
