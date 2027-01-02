@@ -6,6 +6,18 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 3.3 · Road Signs
+
+The whole game now looks like it belongs to the county road department. The title, menus, map and play screen are built from highway signs: green for directions, blue for services, white for your own things, yellow for warnings and the next thing to do. Orange is kept for one job, which is showing what gives you away.
+
+* **What they’re looking for:** The top left of the screen lists the description the county is working from. Anything that matches you is orange. Change clothes or swap cars and it is struck out, until somebody reports the new look. With a scanner you also see where you were last reported and who is out searching.
+* **Why they noticed:** When someone starts to look twice, the game says what caught their eye: a flashlight, the jumpsuit, a car they know, or standing up in the corn.
+* **Where they are:** The edge of the screen lights up on the side each watcher is standing. With a scanner, the small map also shows which way nearby deputies are facing.
+* **About to be grabbed:** Running breaks a deputy’s grip. You now get a warning while there is still time.
+* **A proper map:** The county map is drawn like a survey sheet, with hills, woods and water. Ways out are listed first and wear green plates. The small map turns with you and shows more of the road ahead.
+* **Conversations in the corn:** The crop folds aside so you can see who you’re talking to. The flashlight no longer washes out the leaves beside you.
+* **The Register:** Night photographs are printed bright enough to make out.
+
 ## 3.2 · Word of Mouth
 
 How you move through the county now shapes how townsfolk, clerks and *The Register* treat you, and the remaining reference overlays share the same 1997 paper stock.
@@ -92,7 +104,7 @@ All modes keep their own active save. Choose **Continue** to return to the selec
 
 ## 2.4 · Life Behind the Wheel
 
-Choose County and open M outdoors on foot. In Vehicles & titles, pick a motor pool vehicle for a free shuttle. Other vehicles are marked on the map. Press E to board or get out, V for the cab and hold Q to look behind. Use G for the engine, F for headlights, [ and ] for indicators, U for wipers and R for music or local talk. In winter, give the engine a moment to start.
+Choose County and open M outdoors on foot. In Vehicles and titles, pick a motor pool vehicle for a free shuttle. Other vehicles are marked on the map. Press E to board or get out, V for the cab and hold Q to look behind. Use G for the engine, F for headlights, [ and ] for indicators, U for wipers and R for music or local talk. In winter, give the engine a moment to start.
 
 Park and open I for switches and moving panels. Close the hood to drive. Earn money on shifts, at the oval or by giving someone a ride. Buy a title to keep track of your vehicle and unlock $2 paint jobs. Enclosed vehicles can also take a stripe. In a tow truck, reverse up to a parked vehicle and use Attach winch.
 
@@ -140,7 +152,7 @@ Use **County seed** to revisit a map, or **Shuffle** for a different one. The or
 
 ## Back Roads
 
-Open **County services & trail vehicles** on the map to mark the clinic, courthouse, sheriff’s office, newspaper, garage, nearest ATV or trail bike. Walk to the desk inside each building and press **E**. The clinic treats injuries. The editor can file accounts. The sheriff asks twice before ending a run.
+Open **County services and trail vehicles** on the map to mark the clinic, courthouse, sheriff’s office, newspaper, garage, nearest ATV or trail bike. Walk to the desk inside each building and press **E**. The clinic treats injuries. The editor can file accounts. The sheriff asks twice before ending a run.
 
 Use **I** while seated for repairs, cargo, fuel and heat. **G** starts or stops the engine. **[** and **]** toggle turn signals. Select news, road chatter or weather with **R**. Big impacts break lights, crack glass and puncture tires. An engine with a radiator leak heats up under load. Stop and let it cool before restarting. Use a tire iron to fit your spare or pull up to Bell Motor Repair for a $4 service. Each vehicle keeps its own luggage.
 
@@ -166,7 +178,7 @@ Try the stairs in farmhouses, ranch houses and barns. Deputies can follow a sigh
 
 ## Living County
 
-Open the **Town guide** from your map (**M**) or pack (**I**). It starts in the nearest town. Use the arrows to browse the others. Pick a business to mark its door, then walk up to the counter inside and press **E**. Use **Tab** to switch between nearby actions and **V** to look around.
+Open the **Town guide** from your map (**M**) or pack (**I**). It starts in the nearest town. Use the buttons at the top to browse the others. Pick a business to mark its door, then walk up to the counter inside and press **E**. Use **Tab** to switch between nearby actions and **V** to look around.
 
 Each town has its own shopfronts, diner special and hardware deal. Watch the booths fill at lunch and supper, cross paths with the workers on their way home, or ask a neighbor about the town. The hours in the guide tell you when someone is on duty. You can still enter an empty building.
 
@@ -231,7 +243,7 @@ Each address keeps its layout when you revisit the same county. Look for wardrob
 ## Driving
 
 - **V** puts you behind the wheel of a pickup, sedan or van. **I** opens the glove box. Hold **Q** for a look behind you. The wipers start in rain. For a hood view, turn off **Dashboard in driver’s view** in Settings.
-- Pin a stop on the map and a handwritten card above the speedometer counts the crossroads and calls your turn about 490 feet ahead. Green marks the road on the big map, gold on the small one. Dots mark the last stretch on foot. It folds away when you clear the pin or get out. Pin **County line** to follow your road to the edge.
+- Pin a stop on the map and a road sign above the small map counts the crossroads and calls your turn about 490 feet ahead. Green marks the road on both maps. Dots mark the last stretch on foot. The sign goes away when you clear the pin or get out. Pin **County line** to follow your road to the edge.
 - Traffic stops at stop signs, so watch for brake lights.
 - At a railroad crossing, the bell sounds before the arms come down. While a train is loading at the elevator, that crossing stays closed. Use the next road over.
 - Low on gas? The map shows the nearest can or pump. At a station, stop between the red pumps and press **E**. You can ask for credit, or take a tank and risk being reported. If the attendant hands you a broom, sweep the three marked spots and get back in the driver's seat for your gas.

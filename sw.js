@@ -1,4 +1,4 @@
-const CACHE='county-line-v3.2.0';
+const CACHE='county-line-v3.3.0';
 const STATIC=/\.(glb|mp3|webp|woff2|bin|jpg|jpeg|png|svg|txt)$/i;
 
 self.addEventListener('install',event=>{

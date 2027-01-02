@@ -3,50 +3,51 @@
 <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
- <meta name="theme-color" content="#0d171c">
+ <meta name="theme-color" content="#00573c">
  <meta name="description" content="1997. The transport van has overturned on Route 17. Cross the county line before the search closes in. A single-player backroads manhunt.">
  <link rel="icon" href="./mark.svg">
  <link rel="manifest" href="./manifest.webmanifest">
- <title>County Line · A backroads manhunt</title>
+ <title>County Line: a backroads manhunt</title>
  <link rel="preload" as="image" href="./title.webp" fetchpriority="high">
-  <script type="module" crossorigin src="./assets/index-Ib13WLS4.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BB42rvnW.css">
+  <script type="module" crossorigin src="./assets/index-DSjyyJzs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CxDEULAv.css">
 </head>
 <body>
  <canvas id="world" tabindex="-1" aria-label="County Line game world"></canvas>
  <div id="title" class="cover">
-  <div class="titlepage">
-   <div class="byline"><img src="./mark.svg" alt="Route 17"><span id="date">July 1997</span><i></i><span id="county-name">Clarke County</span></div>
-   <h1 aria-label="County Line">County<br><em>Line</em><i aria-hidden="true"></i></h1>
-   <p id="pitch">The prison van rolled on Route 17. Reach the county line before the search closes in.</p>
+  <div class="assembly">
+   <h1 class="sign" aria-label="County Line"><span id="county-name">Clarke</span><b>County Line</b></h1>
    <div id="choices">
-    <div id="modes" aria-label="Game mode"><button data-action="classic">Classic</button><button data-action="story-mode">Story <span>• The Truth</span></button><button data-action="patrol-mode">Sheriff</button><button data-action="fair-mode">County</button><button data-action="shift-mode" title="Night Shift">Shift</button></div>
-    <div id="units" aria-label="Night Shift service" hidden></div>
-    <div id="seasons" aria-label="Season"></div>
-    <button class="primary" id="continue" data-action="continue" hidden><span>Continue run</span><b>→</b></button>
-    <button class="primary" id="start" data-action="start"><span>Start a run</span><b>→</b></button>
-    <button class="scenario" data-action="cases"><span id="scenario-label">The wreck</span><span id="scenario-place">Dusk · Rain</span><b>›</b></button>
-    <button class="scenario daily" id="daily" data-action="daily"><span id="daily-label">Daily county</span><span id="daily-place"></span><b>›</b></button>
+    <button class="sign exit" id="continue" data-action="continue" hidden><span>Continue run</span></button>
+    <button class="sign exit" id="start" data-action="start"><span>Start a run</span></button>
+    <div class="sign" id="board">
+     <p id="pitch">The prison van rolled on Route 17. Reach the county line before the search closes in.</p>
+     <div id="units" class="pick" aria-label="Night Shift service" hidden></div>
+     <button class="scenario" data-action="cases"><span id="scenario-label">The wreck</span><span id="scenario-place">Dusk, rain</span></button>
+     <button class="scenario daily" id="daily" data-action="daily"><span id="daily-label">Today’s county</span><span id="daily-place"></span></button>
+     <div id="seasons" class="pick" aria-label="Season"></div>
+    </div>
+    <div id="modes" class="sign service pick" aria-label="Game mode"><button data-action="classic">Classic</button><button data-action="story-mode">Story</button><button data-action="patrol-mode">Sheriff</button><button data-action="fair-mode">County</button><button data-action="shift-mode">Night Shift</button></div>
    </div>
-   <div id="loading" hidden><div class="caps"><span id="load">Reading the county</span><span id="percent"></span></div><div class="meter"><div></div></div><p id="loading-tip"></p></div>
+   <div id="loading" class="sign" hidden><div class="caps"><span id="load">Reading the county</span><span id="percent"></span></div><div class="meter"><div></div></div><p id="loading-tip"></p></div>
   </div>
   <footer>
    <div><button data-action="help">How to play</button><button data-action="settings">Settings</button><button data-action="records">Run log</button><button data-action="credits">Credits</button></div>
-   <span class="edition">Single player &nbsp; / &nbsp; <span id="version"></span></span>
+   <span class="edition"><span id="date">July 1997</span>, <span id="version"></span></span>
   </footer>
  </div>
  <div id="hud" hidden>
   <div id="frost" hidden></div>
   <svg id="cracked" hidden aria-hidden="true" viewBox="0 0 1000 600" preserveAspectRatio="none"><path d="M1000 170L946 181 894 165 856 192 804 202 776 231 741 224 626 276 585 265 523 303M858 0L852 32 869 118 839 146 856 192 821 241 826 311 797 361M711 81L769 131 832 164 856 192 885 224 947 233 999 266M917 50L888 114 856 192 886 257 884 294 930 343 913 416M1000 92L926 117 856 192 828 181 778 172M831 167L849 149 880 159 890 185 876 208 838 216 816 201 831 167M900 239L831 231 794 187 811 156 836 142 865 132 893 165 920 189 900 239"/></svg>
-  <button id="chapter" hidden data-action="notes"><span></span><strong></strong></button>
   <div id="window-view" hidden aria-hidden="true"></div>
-  <div id="status" class="tag">
-   <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-   <strong id="state">Unseen</strong><div id="detector"><div></div></div>
+  <div id="glances" aria-hidden="true"></div>
+  <div id="status">
+   <strong id="state">Out of sight</strong><div id="detector"><div></div></div>
+   <div id="traits"></div><span id="lastseen"></span>
+   <button id="chapter" hidden data-action="notes"><span></span><strong></strong></button>
   </div>
-  <div id="time" class="tag"><strong id="clock"></strong><span id="weather"></span></div>
-  <div id="bearing" class="tag"></div>
-  <div id="pin" hidden><div></div><span></span></div>
+  <div id="time"><strong id="clock"></strong><span id="weather"></span></div>
+  <div id="pin" hidden><span></span><div></div></div>
   <div id="notice" role="status" hidden></div>
   <div id="tip" hidden></div>
   <div id="bottom">
@@ -54,8 +55,9 @@
     <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path/></svg>
     <strong></strong><small></small><i aria-hidden="true"></i>
    </div>
-   <div class="radar"><canvas id="radar" aria-label="Local map"></canvas></div>
+   <div class="radar"><canvas id="radar" aria-label="Local map"></canvas><div id="bearing"></div></div>
    <div id="life">
+    <div id="speed" hidden><small>Speed</small><b></b></div>
     <div id="vital-title"></div>
     <div class="bar" id="health"><span>Health</span><i></i></div>
     <div class="bar" id="stamina"><span>Stamina</span><i></i></div>
@@ -77,7 +79,7 @@
  </div>
  <section id="departure" aria-label="Leaving the county" hidden>
   <div class="last-place"><span id="last-place"></span><b id="last-time"></b></div>
-  <p id="last-call"></p><button data-action="skip">Skip ›</button>
+  <p><span id="last-call"></span></p><button data-action="skip">Skip ›</button>
  </section>
  <section id="overlay" hidden></section>
  <noscript>County Line needs JavaScript to play.</noscript>

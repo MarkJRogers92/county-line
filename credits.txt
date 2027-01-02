@@ -9,8 +9,8 @@ Built with Afterglow and Three.js. The county uses the Supercell town,
 rail and farm kits. The search helicopter, driver's hands, deer, herons and hounds
 were made in Blender.
 The patrol car, deputy and civilian bases were made with Meshy. The civilian
-rigs were adapted from The Last Summer. Key art made with OpenAI image
-generation. Cinder Road, radio performances and ambience made
+rigs were adapted from The Last Summer. The title picture is a frame from
+the game. Cinder Road, radio performances and ambience made
 with OpenAI Sound. Vehicle recordings adapted from Supercell by Mark Rogers.
 Additional sounds play through the Web Audio API.
 
