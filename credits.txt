@@ -10,8 +10,10 @@ rail and farm kits. The search helicopter, driver's hands, deer, herons and houn
 were made in Blender.
 The patrol car, deputy and civilian bases were made with Meshy. The civilian
 rigs were adapted from The Last Summer. The title picture is a frame from
-the game. Cinder Road, radio performances and ambience made
-with OpenAI Sound. Vehicle recordings adapted from Supercell by Mark Rogers.
+the game. Dispatch, CB and KCLN voices made with Google Gemini 3.8 Flash TTS.
+Footsteps, sirens and other effects made with ElevenLabs Sound Effects v3.
+Cinder Road and ambience made with OpenAI Sound.
+Vehicle recordings adapted from Supercell by Mark Rogers.
 Additional sounds play through the Web Audio API.
 
 People, agencies, businesses, broadcasts and events are fictional.

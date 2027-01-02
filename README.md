@@ -6,6 +6,12 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 4.3 · On the Air
+
+Pick up the scanner in the grass. You can hear a deputy call in a sighting and dispatch answer the next one. Tune in to KCLN for the local news, or listen to Bev and the driver on CB channel 14. Five new voices share the airwaves.
+
+Listen to your boots as you leave the wet grass, cross the road and climb onto a wooden floor. A patrol car switches from a long wail to a quick yelp when the chase starts. Shut the door and the siren fades behind the walls.
+
 ## 4.2 · Golden Hour
 
 Sunrise and sunset fill the sky with orange and deep blue, and cloud shadows drift over the fields. Trucks kick up dust on dirt roads. Wheels roll and steer, and the school bus and semi sit squarely on the pavement. Ferns, sumac and wildflowers fill the woods, and the cows have new faces.
