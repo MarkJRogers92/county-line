@@ -6,6 +6,15 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 3.1 · Cash & Quiet
+
+Money and bluffing now carry real weight in the manhunt, and the county interface sticks closer to 1997 paper and radio hardware.
+
+* **Pay off wary locals:** With $4 on hand, slip cash to a resident to keep them off the phone and get a clear crossing marked on your map. Some refuse and call faster.
+* **Deputy stops & road checks:** On a foot stop, fold $5 into your palm or point the deputy down the wrong road. At a road check, stop and press **E** to roll down the window: talk through with a cover story, fold $6 inside your papers, or drop a false sighting to clear the gate.
+* **After-hours registers:** Inside a closed diner, garage, hardware store or motel, check the empty till for emergency cash. Skim $2 quietly or clean out the drawer for more; word spreads and makes residents warier.
+* **Paper ledger & map strip:** The Run log, Almanac and Credits now sit on the same printed paper stock as the rest of the forms. The map pencil bar is a flat survey strip, and replay entries use plain dispatch labels.
+
 ## 3.0 · Storm & Signal
 
 Sound, scent, and weather become real parts of the hunt.
