@@ -6,6 +6,12 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 4.2 · Golden Hour
+
+Sunrise and sunset fill the sky with orange and deep blue, and cloud shadows drift over the fields. Trucks kick up dust on dirt roads. Wheels roll and steer, and the school bus and semi sit squarely on the pavement. Ferns, sumac and wildflowers fill the woods, and the cows have new faces.
+
+Each season looks more like itself. Maples blossom in spring, meadows turn to straw in autumn, and winter branches are bare with snow along the tops. Inside, sunlight crosses the floor and the windows look out over the fields. Lit rooms glow amber after dark. House fires burn with real flames, and roadblocks blink a warning before you reach them.
+
 ## 4.1 · Long Shadows
 
 Barns, silos, hay bales and trees now cast shadows well past the yard. Wheat shows its rows from across the river, and the grass at your feet grows out of the soil. After dark the windows go dark too, street lamps fade softly into the air, and you can make yourself out in a lamplit room. Every town sign shows its full name.
