@@ -6,6 +6,26 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 3.6 · The Manhunt
+
+If a resident heads for the phone, catch up and talk before the call goes through. What you say can still change their mind. Once dispatch has heard the report, deputies can return to question the caller. Two descriptions that disagree can split the search. Listen for Sheriff Hale on the scanner.
+
+In wet fields, watch the prints you leave behind. Running in tall corn bends the stalks. Deputies on foot have to get close and see the trail. Rain and sprinklers can wash your prints away. Air One can call a cruiser to the nearest road while its beam sweeps back toward the last sighting.
+
+A new escape opens with a short view over the wreck. Look around, move or use an item to skip it. To take a photograph, pause and choose **Photo mode**. Choose film, set the light, zoom and drag to reframe. Save a JPEG with or without the 1997 date stamp.
+
+## 3.5 · Backcountry
+
+Open **Map → Gravel shortcuts** to pin a nearby turnoff. Brown dashes mark the cuts when you zoom in. Look for wooden signs where gravel meets pavement. The route card still follows the main roads, so use the strip map to follow a shortcut. Gravel is quicker than an open field, but offers little cover. Rain gathers in wheel ruts and spray comes off your tires.
+
+## 3.4 · County Fair
+
+Choose **County** to take a Saturday off from the chase. On foot outside, open the map and ride the shuttle to one of ten events. Talk to the host and follow the gold flags. Walk gently with a full load or time the switch, chute or saw for an extra $3. You can still earn base pay if you miss the bonus. Watch for a ripple at the marina, choose a bid at the auction or join a three-lap race at the speedway.
+
+## 3.3.1 · Getting started
+
+With **No scanner** active, read the sign-out sheet to start Story. Continuing a run that already has the sheet will point you to Sutton place. On a phone, tap an action or **Use** to perform it, and tap **Next** to cycle through nearby actions. The first online visit downloads the game for offline play. Wait for **Offline ready** on the title screen before going offline.
+
 ## 3.3 · Road Signs
 
 The whole game now looks like it belongs to the county road department. The title, menus, map and play screen are built from highway signs: green for directions, blue for services, white for your own things, yellow for warnings and the next thing to do. Orange is kept for one job, which is showing what gives you away.

@@ -1,37 +1,43 @@
-const CACHE='county-line-v3.3.0';
-const STATIC=/\.(glb|mp3|webp|woff2|bin|jpg|jpeg|png|svg|txt)$/i;
-
+const CACHE='county-line-v3.6.0-26ce06737ca4';
+const FILES=["./assets/ClusteredLighting-BeqhuRd8.js","./assets/afro01-CE8x2xB5.bin","./assets/afro01-Hq3sCNJh.webp","./assets/afro01-base-CpWPOSih.webp","./assets/afro01-medium-DHMo_540.webp","./assets/anatomy-BBw1v2XQ.bin","./assets/bob02-2WaNzYXH.webp","./assets/bob02-Bfp8GNAZ.bin","./assets/bob02-base-ARrAaxWZ.webp","./assets/bob02-medium-DlAYGRlz.webp","./assets/brow-DWq3XiOQ.webp","./assets/county-worker-CtolZsD9.js","./assets/dist-CSLdT-DA.js","./assets/gnm-head-Drja3MRC.bin","./assets/hair-LXQmSoYu.webp","./assets/identities-B6VA2_81.bin","./assets/index-CMe-1lU8.js","./assets/index-xLqrElef.css","./assets/lamplists-BG14ZO-Z.js","./assets/lash-DVXVXRmq.webp","./assets/mips.worker-dkBDlr9d.js","./assets/people-Db4QfTqf.bin","./assets/ponytail01-DeKI4JCt.bin","./assets/ponytail01-base-W_SoPEdd.webp","./assets/ponytail01-ig8WM2mc.webp","./assets/ponytail01-medium-BLT3c61-.webp","./assets/portrait-dMeoOupc.bin","./assets/portrait-lod-CMzB4bwG.bin","./assets/renderer-oI7bu89G.js","./assets/residents-u2etpiZu.js","./assets/shell-Csp6G2si.bin","./assets/skin-base-CXozDu4-.webp","./assets/skin-tImPglNN.webp","./credits.txt","./fonts/barlow-condensed-latin-400-normal.woff2","./fonts/barlow-condensed-latin-700-normal.woff2","./fonts/caveat-latin.woff2","./fonts/kalam-latin.woff2","./index.html","./manifest.webmanifest","./mark.svg","./materials/aerial_grass_rock.jpg","./materials/asphalt_02.jpg","./models/bale.glb","./models/barn.glb","./models/billboard.glb","./models/boxcar.glb","./models/cedar.glb","./models/church.glb","./models/corn.glb","./models/cottonwood.glb","./models/cow.glb","./models/crossing.glb","./models/deer.glb","./models/deputy.glb","./models/elevator.glb","./models/farmhouse.glb","./models/fence.glb","./models/grainbin.glb","./models/grip.glb","./models/helicopter.glb","./models/heron.glb","./models/hopper.glb","./models/hound.glb","./models/locomotive.glb","./models/mailbox.glb","./models/mainstreet.glb","./models/man.glb","./models/maple.glb","./models/patrol.glb","./models/pivot.glb","./models/pole.glb","./models/propane.glb","./models/ranch.glb","./models/silo.glb","./models/soybean.glb","./models/station.glb","./models/stopsign.glb","./models/streetlight.glb","./models/tanker.glb","./models/track.glb","./models/tractor.glb","./models/trailer.glb","./models/watertower.glb","./models/windpump.glb","./models/woman.glb","./sound/asphalt.mp3","./sound/cb-14.mp3","./sound/cb-wait.mp3","./sound/cinder-road.mp3","./sound/day.mp3","./sound/deer.mp3","./sound/dispatch-2.mp3","./sound/dispatch.mp3","./sound/gravel.mp3","./sound/heron.mp3","./sound/hound.mp3","./sound/idle.mp3","./sound/kcln-1.mp3","./sound/kcln-2.mp3","./sound/kcln-3.mp3","./sound/kcln-4.mp3","./sound/kcln-5.mp3","./sound/kcln-crossing.mp3","./sound/kcln-jar.mp3","./sound/kcln-mile.mp3","./sound/kcln-mother.mp3","./sound/kcln-witness.mp3","./sound/night.mp3","./sound/organ.mp3","./sound/pull.mp3","./sound/rain.mp3","./sound/rotor.mp3","./sound/second-shift.mp3","./sound/thunder.mp3","./sound/wiper.mp3","./title.webp"];
+const scope=self.registration.scope;
+const urls=new Set(FILES.map(path=>new URL(path,scope).href));
+// On a weak connection an incomplete upgrade must never replace a working copy.
 self.addEventListener('install',event=>{
- self.skipWaiting();
- event.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./mark.svg'])).catch(()=>{}));
+ event.waitUntil((async()=>{
+  if(!FILES.length)return;
+  const cache=await caches.open(CACHE);
+  await cache.addAll(FILES.map(path=>new Request(new URL(path,scope),{cache:'reload'})));
+  await self.skipWaiting();
+ })());
 });
-
 self.addEventListener('activate',event=>{
- event.waitUntil(
-  caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('county-line-')&&k!==CACHE).map(k=>caches.delete(k))))
-   .then(()=>self.clients.claim()).catch(()=>{})
- );
+ event.waitUntil((async()=>{
+  if(!FILES.length)return;
+  for(const name of await caches.keys())if(name.startsWith('county-line-v')&&name!==CACHE)await caches.delete(name);
+  await self.clients.claim();
+ })());
 });
-
+// Only the worker in control can confirm that this page's edition is ready.
+self.addEventListener('message',event=>{
+ if(event.data?.type!=='offline-check'||!urls.has(event.data.entry))return;
+ event.waitUntil((async()=>{
+  const cache=await caches.open(CACHE);
+  if((await cache.keys()).length===urls.size)event.source?.postMessage({type:'offline-ready'});
+ })());
+});
 self.addEventListener('fetch',event=>{
  const req=event.request;
- if(req.method!=='GET')return;
- let url;
- try{url=new URL(req.url)}catch{return}
- if(url.origin!==self.location.origin)return;
- if(STATIC.test(url.pathname)){
-  event.respondWith(
-   caches.match(req).then(hit=>hit||fetch(req).then(res=>{
-    if(res&&res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(req,copy)).catch(()=>{})}
-    return res;
-   })).catch(()=>caches.match(req))
-  );
-  return;
- }
- event.respondWith(
-  fetch(req).then(res=>{
-   if(res&&res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(req,copy)).catch(()=>{})}
-   return res;
-  }).catch(()=>caches.match(req).then(hit=>hit||caches.match('./index.html')))
- );
+ if(req.method!=='GET'||!req.url.startsWith(scope)||!FILES.length)return;
+ const page=req.mode==='navigate'&&[scope,scope+'index.html'].includes(req.url.split(/[?#]/)[0]);
+ if(!page&&!urls.has(req.url))return;
+ // Navigation alone may fall back to HTML. Keep each hashed asset's own MIME type.
+ event.respondWith((async()=>{
+  const cache=await caches.open(CACHE);
+  if(page){
+   try{const live=await fetch(req);if(live.ok)return live}catch{}
+   return await cache.match(scope+'index.html')||Response.error();
+  }
+  return await cache.match(req)||fetch(req);
+ })());
 });
