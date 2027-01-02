@@ -6,6 +6,37 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 4.0 · One Long Night
+
+Choose **Classic → One Long Night** to start by the overturned van in the rain. A quiet escape keeps the search smaller. Sightings draw patrols to the roads around the last report. Listen for the handover at ten at night and six in the morning, or take advantage of a break while Air One refuels. You can cross the line at any time.
+
+**Classic → Starting point → Last coach** starts at Blue Star. For the full journey, mark Blue Star on the map and travel there from the wreck. At the booth, cycle actions with **Tab** or **Next**. Change out of any reported outfit and buy a $4 ticket. Walk to the blue BUS sign on Route 17. You have 45 seconds to board once the bus stops. Miss it and the next driver will take the same ticket.
+
+Aboard the coach, hold **Shift** or tap **Fast** to pass time. Have the conductor punch your ticket. Keep the stub for the last inspection. A signed work slip can also get you past the deputy. You can get off early and try another route.
+
+On a boxcar use **W/S** to move between cars and **A/D** to keep away from the searchlight. If a deputy boards, put distance between you and climb down with **E** while the train is stopped. A car may face a full inspection near a recent sighting. On foot, look for pairs of searchers near the last reported approach. On the river, watch for floating logs and steer through the reeds near the bank.
+
+## 3.9 · Backroads
+
+Open **Map → Hideouts & Blue Star coach** to mark one of eight places. Blue Star sells tickets, Willow Court has a delivery jacket, and Fox Hollow has work clothes and a wash stand. Check freight times at West Grain or lose yourself in the crowd at the Starlite drive-in.
+
+Use the ladders at Harlan and Exchange Street to cross above the alley. At the flood conduit, wait for the water to drop. After you enter, move forward to cross or back to retreat. Heavy rain can force you out. Press **V** in a closed vehicle for the driver’s view and live mirrors.
+
+## 3.8 · In Plain Sight
+
+Change into mechanic coveralls, a delivery jacket or farmhand overalls. Stay still for six seconds on a job to earn $2 and a signed reference. Wear the same clean uniform to use it. Your contact can misdirect one nearby patrol. Keep an eye on the bulletin at the plaza, diner, service station or Exchange Street. A close sighting can put your face on the news even after you change clothes. The motel and Exchange Street offer a haircut or a stage beard.
+
+Change out of reported clothes, turn off the flashlight and join the regulars at the diner, church or drive-in. Moving ends your cover.
+
+## 3.7 · Close Calls
+
+- Crouch near a porch, dumpster, pickup bed or roadside ditch and use the hiding action.
+- **N** holds your breath for five seconds or ducks below the dashboard in a stopped cab. Search dogs still have your scent.
+- **O** switches shoulders. **L** leans near cover. Move to pull back.
+- **G** throws a stone where you aim on foot. Crouch on gravel to refill. In a vehicle, **G** still starts the engine.
+- Crouch for a quiet door. Run through it and someone nearby can hear it slam.
+- On touchscreens, open **Bag → Close calls** for the same actions.
+
 ## 3.6 · The Manhunt
 
 If a resident heads for the phone, catch up and talk before the call goes through. What you say can still change their mind. Once dispatch has heard the report, deputies can return to question the caller. Two descriptions that disagree can split the search. Listen for Sheriff Hale on the scanner.
