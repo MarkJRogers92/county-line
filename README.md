@@ -6,6 +6,15 @@ The prison van has rolled on Route 17. Rain hits the roof. A scanner crackles in
 
 In **Classic**, you have to get out of the county. Trust a stranger, catch the westbound freight, find a car or take the river. Along the way you can find out who opened the van door, and what you tell the local newspaper changes the front page.
 
+## 3.2 · Word of Mouth
+
+How you move through the county now shapes how townsfolk, clerks and *The Register* treat you, and the remaining reference overlays share the same 1997 paper stock.
+
+* **Good word & bad word:** Diner deliveries, helping locals and lending a hand earn trust. Residents hesitate a beat longer before calling in a sighting, and town clerks can warn you about nearby patrols or mark a clear crossing for free.
+* **Cold counters:** Clearing cash drawers, driving off without paying for gas, and refused bribes turn the county wary. Shopkeepers raise prices by a dollar, talk cold, and reach for the phone if you walk in looking like the lookout.
+* **Printed editions:** *The Register* and its saved PNG now include your county reputation, closest call, and active County rules.
+* **Analog forms:** Your Pack, Wreck Notebook, and Town Guide now use 1997 paper stock, ruled steno lines, and yellow-pages styling. Metal vehicle dashboards, the scanner, and CRT terminals stay dark.
+
 ## 3.1 · Cash & Quiet
 
 Money and bluffing now carry real weight in the manhunt, and the county interface sticks closer to 1997 paper and radio hardware.
